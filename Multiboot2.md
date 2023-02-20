@@ -44,3 +44,5 @@ ___
 [specification](https://www.gnu.org/software/grub/manual/multiboot2/multiboot.html)
 
 [OSDev](https://wiki.osdev.org/Multiboot)
+
+[Writing an OS in Rust(first edition)](https://os.phil-opp.com/multiboot-kernel/)
