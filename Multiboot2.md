@@ -8,7 +8,7 @@ multiboot2의 구현체로 ***grub***가 있다.
 
 ___
 
-#### header structure
+#### Header structure
 
 ```
 Offset | Type | Field Name   | Note
@@ -39,7 +39,7 @@ Offset | Type | Field Name   | Note
 
 ___
 
-#### reference
+#### Reference
 
 [specification](https://www.gnu.org/software/grub/manual/multiboot2/multiboot.html)
 
