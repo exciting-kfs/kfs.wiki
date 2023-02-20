@@ -5,3 +5,11 @@
 커널에서 multiboot2 표준을 준수하는 부트로더를 사용하려면, 그에 해당하는 규칙을 준수해야한다.
 
 multiboot2의 구현체로 grub가 있다.
+
+___
+
+#### reference
+
+[specification](https://www.gnu.org/software/grub/manual/multiboot2/multiboot.html)
+
+[OSDev](https://wiki.osdev.org/Multiboot)
