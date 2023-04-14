@@ -1,3 +1,5 @@
+위키피디아에 정리가 잘 되어 있다.
+
 * placement policy
   * Direct Mapped Cache
   * Associative Cache
