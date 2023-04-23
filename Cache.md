@@ -19,3 +19,7 @@
   * WP: Write Protected
   * WC: Write Combining
   * UC: Uncachealbe
+
+
+* virtual address aliasing
+https://www.intel.com/content/www/us/en/docs/programmable/683836/current/virtual-address-aliasing.html
