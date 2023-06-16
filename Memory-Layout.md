@@ -1,8 +1,8 @@
 - A: available
-- R: Reserved
-- K: Kernel
-- V: Vmalloc
-- PMS: Physical Memory Size
+- R: reserved
+- K: kernel
+- V: vmalloc
+- PMS: physical memory size
 
 ```
 PHYSICAL
