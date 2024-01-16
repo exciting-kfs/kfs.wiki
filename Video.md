@@ -1,13 +1,13 @@
 ## KFS v0.0.1
 
-This video shows our kernel can handle keyboard inputs and monitor outputs.
-To implement this, We have to make drivers for PS2 controller and VGA text area.
+This video shows our kernel's capability to manage keyboard inputs and monitor outputs.
+To achieve this, We have to develop drivers for PS2 controller and VGA text area.
 
 https://github.com/exciting-kfs/kfs/assets/56795942/5123f8ce-1091-4257-80af-bc01f0a4ada7
 
 ## KFS v0.0.2
 
-This video shows our kernel running with simple shell and crash report feature implemented by stack trace.
+This video shows our kernel operating with a simple shell and a crash report feature implemented through stack trace.
 
 https://github.com/exciting-kfs/kfs/assets/56795942/6ebe9728-cdc4-4d64-8976-977cc4859b12
 
