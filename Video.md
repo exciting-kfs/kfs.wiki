@@ -16,6 +16,9 @@ https://github.com/exciting-kfs/kfs/assets/56795942/6ebe9728-cdc4-4d64-8976-977c
 In this version, We have implemented a process management system with a simple round robin scheduler.
 Our kernel now includes an init process and can create child processes using `fork` syscall. Despite the absence of filesystem to store programs, the kernel can execute `C` programs. To achieve this, `C` codes is compiled to raw binary and then embedded into the kernel.
 
+![image](https://github.com/exciting-kfs/kfs/assets/56795942/1f73cf52-35d1-4984-8e1e-8e39a6778299)
+
+
 This video shows the execution of C programs that test kernel's signal systems.
 
 https://github.com/exciting-kfs/kfs/assets/56795942/40c21b2d-c4a6-4509-9c98-97e3630d78cf
