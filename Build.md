@@ -1,6 +1,6 @@
 ## Environments
 - Ubuntu 22.04
-- Rustc: nightly-2023-06-30
+- Rust: nightly-2023-06-30
 
 ## Getting Started
 ### Install Dependencies
