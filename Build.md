@@ -6,8 +6,8 @@
 
 ## Getting Started
 ### Install Dependencies
-
-Rust compiler
+- Docker
+- Rust compiler
 ```
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
@@ -20,7 +20,7 @@ rustup component add rust-src --toolchain nightly-2023-06-30-x86_64-unknown-linu
 rustup default nightly-2023-06-30-x86_64-unknown-linux-gnu
 ```
 
-Build and running dependencies
+- Build and running dependencies
 ```
 sudo apt install -y \
             gcc-i686-linux-gnu \
