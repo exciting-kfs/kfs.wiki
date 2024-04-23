@@ -46,8 +46,6 @@ make run
 	- `y`: Debug with vscode. [CodeLLDB](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb) is needed.
 	- `n`: Debug with plain LLDB.
 
----
-
 ## Makefile Targets
 
 ### Build
