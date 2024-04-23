@@ -1,5 +1,3 @@
-# KFS - x86_32 Kernel project
-
 ## Environments
 - Ubuntu 22.04
 - Rustc: nightly-2023-06-30
