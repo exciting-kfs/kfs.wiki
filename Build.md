@@ -14,6 +14,8 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 source $HOME/.cargo/env
 
 rustup install nightly-2023-06-30
+
+rustup component add rust-src --toolchain nightly-x86_64-unkown-linux-gnu
 ```
 
 Build and running dependencies
