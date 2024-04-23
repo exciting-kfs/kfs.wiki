@@ -1,6 +1,32 @@
-# x86_32 Kernel project
+# KFS - x86_32 Kernel project
 
-## Dependencies
+## Environments
+- Ubuntu 22.04
+- Rustc: nightly-2023-06-30
+
+## Getting Started
+### Install Dependencies
+
+Rust compiler
+```
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+
+source $HOME/.cargo/env
+
+rustup install nightly-2023-06-30
+```
+
+Build and running dependencies
+```
+sudo apt install -y \
+            gcc-i686-linux-gnu \
+            qemu-system \
+            qemu-utils \
+            build-essential \
+            xorriso \
+            grub-pc \
+            nasm 
+```
 
 ---
 
