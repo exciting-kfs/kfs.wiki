@@ -31,26 +31,10 @@ sudo apt install -y \
             grub-pc \
             nasm 
 ```
-
----
-
-### Kernel binary
-
-- rust (nightly)
-- nasm 
-- GNU binutils
-- make
-
----
-
-### Run & Debug
-
-- grub2
-- xorriso
-- qemu
-- lldb
-
----
+### Run KFS
+```
+make run
+```
 
 ## Makefile Configs
 
